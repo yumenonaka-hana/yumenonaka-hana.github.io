@@ -83,6 +83,8 @@ footer p:first-child{font-size:1.35rem;letter-spacing:.12em}footer .c{font-size:
 .jump{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem}
 .jump a{min-width:3.6rem;min-height:44px;display:grid;place-items:center;padding:0 .9rem;border-radius:99px;background:#ffffff8c;transition:background .3s}
 .jump a:hover{background:#fff}
+.tolink{display:inline-block;margin-top:.4rem;padding:.5rem 1rem;font-size:1.1rem;font-weight:500;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}.tolink:hover{text-decoration-thickness:2px}:is(.jump,.note2)~.tolink{margin-top:1rem}
+.more{text-align:center;padding:clamp(3rem,6vw,5rem) 0 clamp(2rem,4vw,3rem)}.more p{font-family:var(--ttl);font-size:1.25rem;margin-bottom:1rem}.more .pick{padding:.6rem 2rem;line-height:1.4}
 .note2{margin-top:1.2rem;text-wrap:balance}
 .lead,.yr,.sub,.note,footer{position:relative;z-index:6}
 .year main{position:relative;z-index:1;padding:1rem clamp(.6rem,3vw,3rem) 0}
