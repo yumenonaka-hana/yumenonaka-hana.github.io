@@ -31,6 +31,15 @@ a{color:inherit;text-decoration:none}
 .pick .bead img{transform:scale(1.5);transform-origin:50% 24%}.pick .bead::after{background:radial-gradient(ellipse 15% 8% at 32% 15%,#ffffffd9 0 40%,transparent 100%);box-shadow:inset 0 0 0 1px #ffffff80,inset 0 3px 8px #2a275c40}
 .top{align-items:center}.top .pill{min-height:52px}
 .top .pick{min-height:104px;font-size:1.65rem;gap:1.1rem;padding:0 2.2rem 0 .7rem}.top .pick .bead{width:84px}
+.top .sm{display:flex;gap:.5rem}
+/* 代表写真としずくの作品への大きな入口 */
+.doors{position:relative;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2.6vw,2.4rem);max-width:1240px;margin:0 auto;padding:clamp(1.5rem,3vw,2.5rem) clamp(1rem,4vw,3rem) clamp(4rem,8vw,7rem)}
+.door{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;border-radius:28px;overflow:hidden;background:var(--ink);color:#fff;box-shadow:0 26px 50px -20px #37306c99;transition:background .3s,transform .5s cubic-bezier(.2,.8,.3,1)}
+.door img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.dt{padding:1.1rem 0 1.3rem 1.6rem;line-height:1.5}.dt strong{display:block;font-family:var(--ttl);font-weight:400;font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.35;letter-spacing:.06em}
+.dt span{font-size:1.05rem}
+.door svg{width:52px;height:52px;margin:0 1.4rem;padding:13px;border-radius:50%;background:#fff;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.door:hover{background:#4b4290;transform:translateY(-4px)}:lang(en) .dt strong{letter-spacing:.01em}
 .vine{scroll-margin-top:2rem}
 
 /* 茎としずく */
@@ -133,7 +142,8 @@ footer p:first-child{font-size:1.35rem;letter-spacing:.12em}footer .c{font-size:
 
 @media(max-width:760px){
 .bar .pick{min-height:62px;font-size:1.2rem;gap:.6rem;padding:0 1.2rem 0 .4rem}.bar .pick .bead{width:48px}.bar{margin-bottom:-62px}
-.top .pick{min-height:92px;font-size:1.5rem}.top .pick .bead{width:74px}
+.top .pick{min-height:78px;font-size:1.35rem;gap:.8rem;padding:0 1.4rem 0 .5rem}.top .pick .bead{width:62px}
+.doors{grid-template-columns:1fr;gap:1.4rem}.dt{padding:.9rem 0 1.1rem 1.3rem}.door svg{margin:0 1.1rem}
 .best .yt h1.long{letter-spacing:.02em}.story{font-size:1rem}.yt p{font-size:1rem;text-wrap:balance}
 .hero>img{object-position:15.5% 50%}
 .ttl{right:1.1rem;top:auto;bottom:7svh;transform:none}.ttl h1{font-size:clamp(1.9rem,min(11vw,5.7svh),3.2rem)}
