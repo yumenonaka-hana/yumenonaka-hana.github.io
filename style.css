@@ -102,6 +102,20 @@ footer p:first-child{font-size:1.35rem;letter-spacing:.12em}footer .c{font-size:
 .ev{font-family:var(--ttl);font-size:1.12rem;line-height:1.8;padding:0 0 .9rem;text-wrap:balance}
 .before{text-align:center;padding:0 1rem 2.4rem}
 
+/* 言語の切り替えと英語版 */
+.tl{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:99px;background:#ffffff8c;font-size:1rem;transition:background .3s}.lang:hover{background:#fff}
+.flang{display:inline-block;padding:.5rem 1rem;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+:lang(en) .ttl{writing-mode:horizontal-tb;right:clamp(2rem,9vw,11rem);transform:translateY(-30%);gap:1.1rem}
+:lang(en) .ttl::before{inset:-30% -18%}
+:lang(en) .ttl h1{font-size:clamp(3rem,min(7vw,13svh),6.4rem);letter-spacing:.01em;line-height:1.1}
+:lang(en) .ttl p{letter-spacing:.04em;align-self:flex-start}:lang(en) .ttl p span{display:block;letter-spacing:.04em;margin-top:.3em}
+:lang(en) .mon{grid-template-columns:8rem minmax(0,1fr)}:lang(en) .yrs{grid-template-columns:5.6rem minmax(0,1fr)}
+:lang(en) .mon h2{writing-mode:horizontal-tb;font-size:1.45rem;letter-spacing:0}
+:lang(en) .home-link,:lang(en) .ayumi h2,:lang(en) .contact h2,:lang(en) footer p:first-child{letter-spacing:.02em}
+:lang(en) :is(.ayumi h2,.tag,.ev,.note){text-wrap:balance}
+:lang(en) .best .yt h1{letter-spacing:.01em}:lang(en) .best .yt h1.long{white-space:normal;text-wrap:balance;font-size:clamp(1.7rem,5vw,3.8rem);max-width:12em}
+
 /* 大きく見る */
 #lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--night);color:#f3eefd;overflow:hidden;touch-action:pan-y pinch-zoom}
 #lb::backdrop{background:var(--night)}
@@ -125,6 +139,10 @@ footer p:first-child{font-size:1.35rem;letter-spacing:.12em}footer .c{font-size:
 .ttl{right:1.1rem;top:auto;bottom:7svh;transform:none}.ttl h1{font-size:clamp(1.9rem,min(11vw,5.7svh),3.2rem)}
 .vine{grid-template-columns:1fr}.bead{width:36vw}
 .mon{display:block}.mon h2{writing-mode:horizontal-tb;position:static;font-size:1.7rem;padding:0 0 .7rem .3rem}
+:lang(en) .mon{display:block}:lang(en) .mon h2{font-size:1.6rem}
+:lang(en) .ttl{right:auto;left:1.3rem;bottom:8svh;transform:none}:lang(en) .ttl h1{font-size:clamp(2.7rem,min(14vw,9svh),4rem)}
+.top .pill:not(.pick){padding:0 .9rem;font-size:.95rem}.top{gap:.5rem}
+:lang(en) :is(.story,.contact p,.lead) br{display:none}:lang(en) .story,:lang(en) .contact p,:lang(en) .lead{text-wrap:balance}
 .grid{--h:150px;gap:6px}.grid.large{--h:215px}.yh{padding-top:5.4rem}.pn{gap:1.6rem 2.4rem}.home-btn{order:3}.grid b{right:5px;bottom:5px;font-size:.8rem}
 .big{inset:3.8rem 0 7rem;width:100%;height:calc(100% - 10.8rem)}
 .prev,.next{top:auto;bottom:1.1rem;margin:0}.cap{bottom:1.8rem}

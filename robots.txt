@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yumenonaka-hana.github.io/sitemap.xml

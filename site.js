@@ -21,10 +21,12 @@ addEventListener('visibilitychange',go);addEventListener('lb',go);go()})();
 // 大きく見る
 (()=>{const lb=document.getElementById('lb');if(!lb)return;
 const $=s=>lb.querySelector(s),big=$('.big'),amb=$('.amb'),cap=$('.cap');let n=0,tx=null;
-const url=(i,s='')=>`photos/${PH[i][4]}/${String(PH[i][0]).padStart(4,'0')}${s}.webp`;
-function show(i){n=(i+PH.length)%PH.length;const me=n,m=PH[n][3];big.classList.add('wait');amb.src=url(n,'s');
-const im=new Image();im.onload=im.onerror=()=>{if(me!==n)return;big.src=im.src;big.alt=`${PH[n][4]}年の写真 ${n+1}`;big.classList.remove('wait')};im.src=url(n);
-cap.textContent=`${PH[n][4]}年${m?m+'月':''}　${n+1} / ${PH.length}`;
+const en=document.documentElement.lang==='en',MO='January February March April May June July August September October November December'.split(' ');
+const when=([,,,m,y])=>en?(m?MO[m-1]+' ':'')+y:`${y}年${m?m+'月':''}`;
+const url=(i,s='')=>`${en?'../':''}photos/${PH[i][4]}/${String(PH[i][0]).padStart(4,'0')}${s}.webp`;
+function show(i){n=(i+PH.length)%PH.length;const me=n;big.classList.add('wait');amb.src=url(n,'s');
+const im=new Image();im.onload=im.onerror=()=>{if(me!==n)return;big.src=im.src;big.alt=en?`Photo ${n+1}, ${when(PH[n])}`:`${when(PH[n])}の写真 ${n+1}`;big.classList.remove('wait')};im.src=url(n);
+cap.textContent=`${when(PH[n])}　${n+1} / ${PH.length}`;
 [1,-1].forEach(k=>new Image().src=url((n+k+PH.length)%PH.length))}
 const ev=()=>dispatchEvent(new Event('lb'));
 document.querySelectorAll('.grid a').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();show(+a.dataset.n);lb.showModal();document.documentElement.style.overflow='hidden';history.pushState({lb:1},'');ev()}));
