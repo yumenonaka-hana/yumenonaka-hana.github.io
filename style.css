@@ -165,3 +165,4 @@ footer p:first-child{font-size:1.35rem;letter-spacing:.12em}footer .c{font-size:
 .prev,.next{top:auto;bottom:1.1rem;margin:0}.cap{bottom:1.8rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}#seeds{display:none}}
+.nb{display:inline-block}
